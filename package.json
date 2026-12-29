@@ -1,0 +1,23 @@
+{
+  "name": "matchengine-ts",
+  "version": "1.0.0",
+  "description": "A high-performance order matching engine written in TypeScript",
+  "main": "dist/core/index.js",
+  "types": "dist/core/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "demo": "tsx src/demo.ts"
+  },
+  "keywords": ["matching-engine", "order-book", "trading", "typescript"],
+  "author": "panrui1984",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  }
+}
